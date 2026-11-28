@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sabor Gaúcho Churrascaria | Buffet livre e churrasco na brasa</title>
+<meta name="description" content="Churrascaria Sabor Gaúcho: buffet livre, churrasco na brasa e costela fogo de chão aos sábados e domingos. Veja o cardápio e solicite sua reserva.">
+<meta property="og:title" content="Sabor Gaúcho Churrascaria">
+<meta property="og:description" content="Buffet livre e churrasco na brasa, com atendimento de excelência.">
+<meta name="theme-color" content="#fbefd8">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zilla+Slab:wght@400;600;700&display=swap">
+<style>
+:root{--bg:#fbefd8;--ink:#3a2216;--red:#7b2d1a;--brown:#5a3a28;--ln:#e3d0aa;--sand:#f1e0bd;--slab:'Zilla Slab',Rockwell,'Roboto Slab',Georgia,serif}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:80px;overflow-x:clip}
+body{margin:0;font:19px/1.6 var(--slab);color:var(--ink);background:var(--bg);overflow-x:clip}
+h1,h2,h3{font-weight:700;text-transform:uppercase;line-height:1.1;margin:0;letter-spacing:.02em}
+h2{font-size:clamp(30px,4.6vw,50px)}
+p{margin:0 0 1em}a{color:inherit}img{display:block;max-width:100%}
+:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+.wrap{max-width:1100px;margin:0 auto;padding:0 24px}
+section{padding:88px 0}.c{text-align:center}
+.btn{display:inline-block;padding:12px 22px;font:700 13px var(--slab);letter-spacing:.12em;text-transform:uppercase;text-decoration:none;background:var(--red);color:#fff;border:2px solid var(--red);cursor:pointer;transition:background .2s,color .2s}
+.btn:hover{background:#5f2013;border-color:#5f2013}
+.btn-o{background:transparent;color:#fff;border-color:#fff}.btn-o:hover{background:#fff;color:var(--red);border-color:#fff}
+.btns{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+.pend{color:var(--red);font-style:italic}
+.top{position:fixed;inset:0 0 auto 0;z-index:50;background:var(--bg);border-bottom:1px solid var(--ln);padding-top:env(safe-area-inset-top,0px)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;height:72px;max-width:1200px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;font:700 20px var(--slab);text-transform:uppercase;color:var(--red)}
+.brand img{width:48px;height:48px;border-radius:50%}
+.nav{display:flex;align-items:center;gap:26px}
+.nav a:not(.btn){text-decoration:none;font:700 13px var(--slab);letter-spacing:.1em;text-transform:uppercase;color:var(--brown)}
+.nav a:not(.btn):hover{color:var(--red)}
+.nav .btn{padding:9px 16px;font-size:12px}
+.burger{display:none;background:none;border:2px solid var(--red);color:var(--red);width:44px;height:44px;font-size:20px;cursor:pointer}
+.hero{position:relative;margin-top:72px;min-height:calc(100svh - 72px);display:grid;place-items:center;text-align:center;color:#fff;padding:60px 0;background:var(--ink)}
+.hero>img,.band>img,.visit>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero>img{object-position:center 35%}
+.hero::before,.band::before{content:"";position:absolute;inset:0;z-index:1;background:rgba(30,15,8,.5)}
+.hero .wrap,.band .wrap{position:relative;z-index:2}
+.hero h1{font-size:clamp(46px,9vw,104px);margin-bottom:12px}
+.hero p{font-size:clamp(18px,2.4vw,24px);text-transform:uppercase;letter-spacing:.12em;margin-bottom:28px}
+.intro p{max-width:680px;margin:0 auto 1em;color:var(--brown)}
+.intro .logo{width:190px;height:190px;border-radius:50%;margin:0 auto 28px}
+.intro .btns{margin:26px 0}
+.info3{display:grid;grid-template-columns:repeat(3,1fr);gap:40px;margin-top:48px}
+.info3 h3{font-size:20px;color:var(--red);margin-bottom:6px}.info3 p{margin:0;font-size:17px}
+.band{position:relative;display:grid;place-items:center;text-align:center;min-height:420px;color:#fff;background:var(--ink);padding:70px 0}
+.band h2{font-size:clamp(34px,6vw,68px);margin-bottom:14px}.band p{max-width:560px;margin:0 auto 24px}
+.hist{background:var(--brown);color:var(--bg);text-align:center}.hist p{max-width:680px;margin:20px auto 0;font-size:21px}
+.hist .pend{color:#e9c99b;font-size:17px}
+.tag{display:inline-block;margin-top:18px;font:700 12px var(--slab);letter-spacing:.14em;text-transform:uppercase;border:1px solid var(--bg);padding:4px 10px}
+.prices{display:flex;justify-content:center;gap:56px;margin:32px 0 44px;flex-wrap:wrap}
+.prices small{display:block;font:700 13px var(--slab);letter-spacing:.14em;text-transform:uppercase;color:var(--brown)}
+.prices b{font:700 clamp(40px,6vw,64px)/1.1 var(--slab);color:var(--red)}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-bottom:28px}
+.tabs button{background:transparent;border:2px solid var(--red);color:var(--red);font:700 13px var(--slab);letter-spacing:.1em;text-transform:uppercase;padding:9px 16px;cursor:pointer}
+.tabs button[aria-selected=true]{background:var(--red);color:#fff}
+.list{list-style:none;margin:0 auto 24px;padding:0;max-width:820px;text-align:left}
+.row{display:flex;justify-content:space-between;gap:20px;padding:16px 0;border-bottom:1px solid var(--ln)}
+.row h3{font-size:19px}.row p{margin:2px 0 0;font-size:16px;color:var(--brown)}
+.row em{font:700 11px var(--slab);letter-spacing:.1em;text-transform:uppercase;color:var(--red);margin-left:8px}
+.pr{font:700 16px var(--slab);white-space:nowrap}
+.note{font-size:15px;color:var(--brown);max-width:720px;margin:0 auto;text-align:center}
+.gal{background:var(--sand)}
+.grid{display:grid;grid-template-columns:repeat(12,1fr);grid-auto-rows:200px;gap:10px;margin:36px 0 20px}
+.grid figure{margin:0;position:relative;overflow:hidden;background:#fff}
+.grid img{width:100%;height:100%;object-fit:cover}
+.grid figcaption{position:absolute;left:0;bottom:0;background:rgba(58,34,22,.88);color:#fff;font:700 12px var(--slab);letter-spacing:.08em;text-transform:uppercase;padding:6px 12px}
+.g1{grid-column:1/8;grid-row:1/3}.g2,.g3{grid-column:8/13}.g4{grid-column:1/7}.g5{grid-column:7/13}
+.form-w{max-width:680px;margin:36px auto 0;text-align:left}
+form{display:grid;grid-template-columns:1fr 1fr;gap:16px}.f{grid-column:span 2}
+label{display:block;font:700 12px var(--slab);letter-spacing:.14em;text-transform:uppercase;margin-bottom:6px;color:var(--brown)}
+input,select,textarea{width:100%;font:17px var(--slab);color:var(--ink);background:#fff;border:2px solid var(--ln);padding:11px}
+textarea{min-height:90px;resize:vertical}
+#st{grid-column:span 2;font-size:16px}#st textarea{margin:10px 0}
+.visit{position:relative;min-height:480px;display:flex;align-items:center;background:var(--ink);padding:60px 0}
+.visit .wrap{position:relative;z-index:2;display:flex;justify-content:flex-end;width:100%}
+.vbox{background:var(--brown);color:#fff;padding:38px;max-width:460px}
+.vbox h2{font-size:34px;margin-bottom:14px}.vbox dl{margin:0}.vbox dt{font:700 12px var(--slab);letter-spacing:.14em;text-transform:uppercase;color:#e9c99b;margin-top:12px}.vbox dd{margin:0}
+.vbox .pend{color:#e9c99b}.vbox .btn{margin-top:22px;background:#fff;color:var(--red);border-color:#fff}.vbox .btn:hover{background:var(--sand)}
+.vbox p{font-size:14px;margin:14px 0 0;color:#e9d9b8}
+footer{background:var(--ink);color:#e9d9b8;padding:56px 0 28px;font-size:16px}
+.fg{display:grid;grid-template-columns:1.3fr 1fr 1fr 1fr;gap:40px}
+footer h3{font-size:13px;letter-spacing:.16em;color:#e9c99b;margin-bottom:12px}
+footer ul{list-style:none;margin:0;padding:0}footer li{margin-bottom:6px}footer a{text-decoration:none}footer a:hover{text-decoration:underline}
+.fb{display:flex;align-items:center;gap:12px;font:700 20px var(--slab);text-transform:uppercase;color:#fff;margin-bottom:12px}.fb img{width:48px;height:48px;border-radius:50%}
+.copy{border-top:1px solid rgba(233,217,184,.2);margin-top:36px;padding-top:18px;font-size:14px}
+.side{position:fixed;right:calc(12px + env(safe-area-inset-right,0px));bottom:calc(20px + env(safe-area-inset-bottom,0px));display:flex;flex-direction:column;gap:10px;z-index:40}
+.side a{width:44px;height:44px;border-radius:50%;background:var(--red);display:grid;place-items:center;box-shadow:0 0 0 2px var(--bg)}
+.side a::before{content:"";width:56%;height:56%;background:var(--bg);-webkit-mask:var(--m) center/contain no-repeat;mask:var(--m) center/contain no-repeat}
+.side a:hover{background:#5f2013}
+@media(max-width:900px){
+section{padding:64px 0}.burger{display:block}
+.nav{display:none;position:absolute;top:100%;left:0;right:0;background:var(--bg);border-bottom:1px solid var(--ln);flex-direction:column;align-items:stretch;gap:0;padding:8px 24px 24px}
+.top.open .nav{display:flex}
+.nav a:not(.btn){padding:14px 0;border-bottom:1px solid var(--ln)}.nav .btn{margin-top:16px;text-align:center}
+.info3{grid-template-columns:1fr;gap:24px}.fg{grid-template-columns:1fr 1fr}
+.grid{grid-template-columns:repeat(2,1fr);grid-auto-rows:150px}
+.g1{grid-column:1/3;grid-row:auto/span 2}.g2,.g3,.g4,.g5{grid-column:auto}
+.visit .wrap{justify-content:center}.prices{gap:28px}}
+@media(max-width:520px){form{grid-template-columns:1fr}.f,#st{grid-column:auto}.fg{grid-template-columns:1fr}.vbox{padding:28px}}
+
+.hero>img{object-position:center 60%}
+.visit::before{content:"";position:absolute;inset:0;z-index:1;background:rgba(30,15,8,.45)}
+</style>
+</head>
+<body>
+<header class="top" id="top"><div class="wrap">
+  <a class="brand" href="#inicio"><img src="img/logo.jpg" alt="" width="48" height="48"><span>Sabor Gaúcho</span></a>
+  <button class="burger" id="burger" aria-label="Abrir menu" aria-expanded="false" aria-controls="nav">☰</button>
+  <nav class="nav" id="nav" aria-label="Principal">
+    <a href="#inicio">Início</a><a href="#historia">Nossa história</a><a href="#cardapio">Cardápio</a><a href="#galeria">Galeria</a><a href="#contato">Contato</a>
+    <a class="btn" href="#reservas">Reservar</a>
+  </nav>
+</div></header>
+<main>
+<section class="hero" id="inicio">
+  <img src="img/hero.jpg" alt="Costelas assando no fogo de chão ao pôr do sol" width="1200" height="2133">
+  <div class="wrap"><h1>Sabor Gaúcho</h1><p>Costela no fogo de chão e buffet à vontade</p>
+  <div class="btns"><a class="btn" href="#reservas">Reservar mesa</a><a class="btn btn-o" href="#cardapio">Ver cardápio</a></div></div>
+</section>
+<section class="intro c" id="experiencia"><div class="wrap">
+  <img class="logo" src="img/logo.jpg" alt="Logo Sabor Gaúcho Churrascaria" width="190" height="190" loading="lazy">
+  <div class="btns"><a class="btn" href="#cardapio">Cardápio</a><a class="btn" href="#reservas">Reservas</a><a class="btn" href="#contato">Como chegar</a></div>
+  <p>Na Sabor Gaúcho, buffet livre e churrasco se encontram na mesma casa: carnes assadas na brasa, pratos à vontade e atendimento de excelência.</p>
+  <div class="info3"><div><h3>Na brasa</h3><p>Costelas e peças grandes assadas no fogo de chão.</p></div><div><h3>Buffet livre</h3><p>Pratos quentes, acompanhamentos e saladas à vontade.</p></div><div><h3>Atendimento</h3><p>Hospitalidade para almoçar em família, com amigos ou a trabalho.</p></div></div>
+</div></section>
+<section class="band"><img src="img/carnes-tabua.jpg" alt="" width="900" height="675" loading="lazy">
+  <div class="wrap"><h2>Costela fogo de chão</h2><p>Todo sábado e domingo, a costela é assada lentamente na brasa, no ponto da tradição gaúcha.</p><a class="btn btn-o" href="#cardapio">Ver cardápio</a></div>
+</section>
+<section class="hist" id="historia"><div class="wrap"><h2>Nossa história</h2>
+  <p>O churrasco gaúcho nasceu da brasa, do tempo e do hábito de reunir pessoas ao redor da mesa. É esse espírito que a Sabor Gaúcho quer levar a cada visita.</p>
+  <p class="pend">Substituir pela história real da casa: origem, fundadores e trajetória.</p><span class="tag">Texto provisório</span>
+</div></section>
+<section id="cardapio" class="c"><div class="wrap"><h2>Cardápio</h2>
+  <div class="prices"><div><small>Buffet livre</small><b>R$ 39,99</b></div><div><small>Buffet livre com churrasco</small><b>R$ 69,99</b></div></div>
+  <div class="tabs" id="tabs" role="tablist" aria-label="Categorias do cardápio"></div>
+  <ul class="list" id="menu" role="tabpanel"></ul>
+  <p class="note">Valores do buffet conforme divulgação do restaurante no Instagram, sujeitos a alteração. Itens marcados como “demonstração” e preços “a confirmar” devem ser validados antes da publicação.</p>
+</div></section>
+<section class="gal c" id="galeria"><div class="wrap"><h2>Galeria</h2>
+  <div class="grid">
+    <figure class="g1"><img src="img/buffet-peixe.jpg" alt="Filé de peixe grelhado com ervas" loading="lazy"><figcaption>Filé de peixe grelhado</figcaption></figure>
+    <figure class="g2"><img src="img/buffet-frango.jpg" alt="Filé de frango ao molho Califórnia" loading="lazy"><figcaption>Frango ao molho Califórnia</figcaption></figure>
+    <figure class="g3"><img src="img/buffet-legumes.jpg" alt="Mix de legumes" loading="lazy"><figcaption>Mix de legumes</figcaption></figure>
+    <figure class="g4"><img src="img/buffet-tortei.jpg" alt="Tortei de abóbora ao molho" loading="lazy"><figcaption>Tortei de abóbora</figcaption></figure>
+    <figure class="g5"><img src="img/buffet-penne.jpg" alt="Penne à bolonhesa gratinado" loading="lazy"><figcaption>Penne à bolonhesa</figcaption></figure>
+  </div>
+  <p class="note">Fotos do buffet fornecidas pelo restaurante. Incluir fotos oficiais do ambiente, das mesas e do churrasqueiro. As imagens do topo, da faixa de costela e da seção de visita são ilustrativas.</p>
+</div></section>
+<section id="reservas" class="c"><div class="wrap"><h2>Reserve sua mesa</h2>
+  <p style="max-width:560px;margin:14px auto 0;color:var(--brown)">Preencha os dados e enviaremos sua solicitação pelo WhatsApp. A reserva só é confirmada pelo restaurante.</p>
+  <div class="form-w"><form id="rf" novalidate>
+    <div class="f"><label for="n">Nome</label><input id="n" autocomplete="name" required></div>
+    <div><label for="d">Data</label><input id="d" type="date" required></div>
+    <div><label for="h">Horário</label><select id="h"></select></div>
+    <div><label for="q">Pessoas</label><select id="q"></select></div>
+    <div><label for="t">Telefone</label><input id="t" type="tel" autocomplete="tel" placeholder="(00) 00000-0000"></div>
+    <div class="f"><label for="o">Observações</label><textarea id="o"></textarea></div>
+    <div class="f"><button class="btn" type="submit">Enviar pelo WhatsApp</button></div>
+    <div id="st" role="status" aria-live="polite"></div>
+  </form></div>
+</div></section>
+<section class="visit" id="contato"><img src="img/carnes-brasa.jpg" alt="" width="1200" height="1232" loading="lazy">
+  <div class="wrap"><div class="vbox"><h2>Venha nos visitar</h2><dl>
+    <dt>Endereço</dt><dd>Avenida Marginal Oeste, 1510, Balneário Camboriú, SC, 88340-000</dd>
+    <dt>Horário</dt><dd>Das 11h às 15h <span class="pend">(dias a confirmar)</span></dd>
+    <dt>Telefone</dt><dd class="pend">A informar</dd>
+    <dt>WhatsApp</dt><dd class="pend" id="wn">A informar</dd>
+    <dt>Instagram</dt><dd><a href="https://www.instagram.com/rsaborgaucho" target="_blank" rel="noopener">@rsaborgaucho</a></dd></dl>
+    <a class="btn" href="https://www.google.com/maps/search/?api=1&query=Avenida+Marginal+Oeste+1510+Balne%C3%A1rio+Cambori%C3%BA+SC" target="_blank" rel="noopener">Abrir no Google Maps</a>
+    <p>Mapa incorporado indisponível nesta versão de apresentação.</p></div></div>
+</section>
+</main>
+<footer><div class="wrap">
+  <div class="fg">
+    <div><div class="fb"><img src="img/logo.jpg" alt="" width="48" height="48">Sabor Gaúcho</div><p>Churrascaria e restaurante. Buffet livre e churrasco na brasa.</p></div>
+    <div><h3>Navegação</h3><ul><li><a href="#historia">Nossa história</a></li><li><a href="#cardapio">Cardápio</a></li><li><a href="#galeria">Galeria</a></li><li><a href="#reservas">Reservas</a></li></ul></div>
+    <div><h3>Contato</h3><ul><li>Av. Marginal Oeste, 1510</li><li>Balneário Camboriú, SC</li><li>Das 11h às 15h</li></ul></div>
+    <div><h3>Redes</h3><ul><li><a href="https://www.instagram.com/rsaborgaucho" target="_blank" rel="noopener">Instagram</a></li><li><a href="https://www.ifood.com.br/delivery/camboriu-sc/restaurante-sabor-gaucho-varzea-do-ranchinho/63e0eb1a-4696-46ee-935c-3482b263a310" target="_blank" rel="noopener">iFood</a></li></ul></div>
+  </div>
+  <div class="copy">© <span id="yr"></span> Sabor Gaúcho Churrascaria. Todos os direitos reservados. Protótipo para apresentação: imagens ilustrativas e dados provisórios sujeitos a confirmação.</div>
+</div></footer>
+<div class="side" aria-label="Canais de atendimento">
+  <a href="https://www.ifood.com.br/delivery/camboriu-sc/restaurante-sabor-gaucho-varzea-do-ranchinho/63e0eb1a-4696-46ee-935c-3482b263a310" target="_blank" rel="noopener" aria-label="Pedir pelo iFood" style="--m:url(img/icone-ifood.png)"></a>
+  <a id="swa" href="#reservas" aria-label="WhatsApp" style="--m:url(img/icone-whatsapp.png)"></a>
+  <a href="https://www.instagram.com/rsaborgaucho" target="_blank" rel="noopener" aria-label="Instagram" style="--m:url(img/icone-instagram.png)"></a>
+</div>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Restaurant","name":"Sabor Gaúcho Churrascaria","servesCuisine":"Churrasco","address":{"@type":"PostalAddress","streetAddress":"Avenida Marginal Oeste, 1510","addressLocality":"Balneário Camboriú","addressRegion":"SC","postalCode":"88340-000","addressCountry":"BR"},"sameAs":["https://www.instagram.com/rsaborgaucho"]}</script>
+<script>
+/* Configuração: preencher com o WhatsApp oficial (somente dígitos, com 55 e DDD). Ex.: 5547999999999 */
+var CONFIG={whatsapp:""};
+var $=function(i){return document.getElementById(i)};
+
+/* Cabeçalho */
+(function(){var t=$('top'),b=$('burger');
+function s(){t.classList.toggle('solid',scrollY>40)}addEventListener('scroll',s,{passive:true});s();
+b.addEventListener('click',function(){var o=t.classList.toggle('open');b.setAttribute('aria-expanded',o);b.setAttribute('aria-label',o?'Fechar menu':'Abrir menu')});
+$('nav').addEventListener('click',function(e){if(e.target.tagName==='A'){t.classList.remove('open');b.setAttribute('aria-expanded','false')}});})();
+
+/* Cardápio: [nome, descrição, preço, demonstração?] */
+(function(){
+var A='a confirmar',M={
+"Cortes especiais":[["Costela fogo de chão","Assada lentamente na brasa, aos sábados e domingos.",A],["Picanha","Corte nobre, assada na brasa.",A,1],["Fraldinha","Sabor intenso, fatiada na hora.",A,1],["Maminha","Macia, com tempero gaúcho.",A,1]],
+"Rodízio":[["Buffet livre","Buffet à vontade com pratos quentes e saladas.","R$ 39,99"],["Buffet livre com churrasco","Buffet e carnes assadas na brasa à vontade.","R$ 69,99"]],
+"Buffet":[["Filé de peixe grelhado","Empanado dourado, com ervas frescas.","no buffet"],["Filé de frango ao molho Califórnia","Frango com frutas em molho agridoce.","no buffet"],["Mix de legumes","Cenoura, brócolis e couve-flor.","no buffet"],["Tortei de abóbora","Massa recheada ao molho de tomate.","no buffet"],["Penne à bolonhesa","Molho de carne com queijo derretido.","no buffet"]],
+"Acompanhamentos":[["Batata com salsa","Batatas douradas com ervas.",A,1],["Arroz e feijão","O tradicional bem feito.",A,1],["Farofa da casa","Crocante e temperada.",A,1]],
+"Entradas":[["Pão de alho","Quentinho, na brasa.",A,1],["Queijo coalho","Grelhado com melaço.",A,1],["Linguiça acebolada","Porção para dividir.",A,1]],
+"Sobremesas":[["Pudim","Cremoso, com calda de caramelo.",A,1],["Mousse do dia","Sabor conforme a casa.",A,1],["Frutas da estação","Frescas e geladas.",A,1]],
+"Bebidas":[["Refrigerantes","Lata ou 600 ml.",A,1],["Sucos naturais","Fruta da estação.",A,1],["Cervejas","Geladas, long neck.",A,1]]};
+var tb=$('tabs'),ul=$('menu'),ks=Object.keys(M);
+function show(k){ul.innerHTML=M[k].map(function(i){return '<li class="row"><div><h3>'+i[0]+(i[3]?'<em>demonstração</em>':'')+'</h3><p>'+i[1]+'</p></div><span class="pr">'+i[2]+'</span></li>'}).join('');
+[].forEach.call(tb.children,function(b){b.setAttribute('aria-selected',b.textContent===k)})}
+ks.forEach(function(k){var b=document.createElement('button');b.type='button';b.setAttribute('role','tab');b.textContent=k;b.onclick=function(){show(k)};tb.appendChild(b)});
+show(ks[0]);})();
+
+/* Reservas via WhatsApp */
+(function(){
+var h=$('h'),q=$('q'),d=$('d'),st=$('st'),wa=CONFIG.whatsapp.replace(/\D/g,'');
+for(var m=660;m<=870;m+=30){var v=('0'+Math.floor(m/60)).slice(-2)+':'+('0'+m%60).slice(-2);h.add(new Option(v,v))}
+for(var p=1;p<=10;p++)q.add(new Option(p+(p>1?' pessoas':' pessoa'),p));q.add(new Option('Mais de 10 pessoas','Mais de 10'));
+d.min=new Date().toISOString().slice(0,10);
+if(wa){$('swa').href='https://wa.me/'+wa;$('swa').target='_blank';$('swa').rel='noopener';$('wn').textContent='Chamar no WhatsApp';$('wn').className=''}
+$('rf').addEventListener('submit',function(e){e.preventDefault();
+if(!$('n').value.trim()||!d.value){st.textContent='Informe o nome e a data para continuar.';return}
+var dt=d.value.split('-').reverse().join('/');
+var msg=['Olá! Gostaria de solicitar uma reserva na Sabor Gaúcho.','','Nome: '+$('n').value.trim(),'Data: '+dt,'Horário: '+h.value,'Pessoas: '+q.value].concat($('t').value?['Telefone: '+$('t').value]:[],$('o').value?['Observações: '+$('o').value]:[]).join('\n');
+if(wa){window.open('https://wa.me/'+wa+'?text='+encodeURIComponent(msg),'_blank','noopener');st.textContent='Abrimos o WhatsApp com a sua solicitação. A reserva só está confirmada quando o restaurante responder.'}
+else{st.innerHTML='O WhatsApp do restaurante ainda não está configurado, então nada foi enviado. Copie a mensagem abaixo e envie pelo canal oficial.<textarea readonly id="mt"></textarea><button type="button" class="btn" id="cp">Copiar mensagem</button>';
+$('mt').value=msg;$('cp').onclick=function(){$('mt').select();try{navigator.clipboard.writeText(msg)}catch(x){document.execCommand('copy')}this.textContent='Mensagem copiada'}}});})();
+$('yr').textContent=new Date().getFullYear();
+</script>
+</body>
+</html>
